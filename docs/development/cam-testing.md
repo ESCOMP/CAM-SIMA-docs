@@ -12,22 +12,28 @@ Users can manually run regression tests on Derecho to ensure that the model buil
 !!! Warning "run git-fleximod"
     Make sure you have run `bin/git-fleximod update` before you run the tests!
 
-For running GNU tests*:
+!!! Note "CAM_ACCOUNT"
+    You may also have to include the environment variable `CAM_ACCOUNT` on derecho, which is your account key.
+
+For running GNU tests:
 ```
 env CAM_FC=gnu ./test_driver.sh -f
 ```
 
-For running Intel tests*:
+For running Intel tests:
 ```
 env CAM_FC=intel ./test_driver.sh -f
 ```
 
-For running NVHPC tests*:
+For running NVHPC tests:
+
+The NVHPC test can be run more quickly via the GitHub runner on CIRRUS. To kick off the test, click on the pending workflow on the PR page, then click `review pending deployments` to deploy the test. If you do not have permission to deploy tests to CIRRUS, reach out to a CAM SE.
+
+If, however, there are answer differences for the NVHPC test, you need to run it on derecho and archive the baselines before it will pass via CIRRUS:
 ```
 env CAM_FC=nvhpc ./test_driver.sh -f
 ```
 
-*Note: you may also have to include the environment variable `CAM_ACCOUNT` on derecho, which is your account key
 
 !!! Note "test_driver.sh default"
     By default, `test_driver.sh` will compare against the baselines in `/glade/campaign/cesm/amwg/soft_eng/sima_baselines/latest_<CAM_FC>`. If you wish to compare against different baselines, specify the path to those baselines with the environment variable `BL_TESTDIR`
