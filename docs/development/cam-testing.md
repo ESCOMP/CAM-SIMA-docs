@@ -44,7 +44,7 @@ env CAM_FC=nvhpc ./test_driver.sh -f
 
 Running the script will produce a directory in your scratch space labeled `aux_sima_<CAM_FC>_<timestamp>`, where `<CAM_FC>` is the compiler you chose, and `<timestamp>` is the timestamp (starting with the date) of when the tests were started, along with a job submitted to the local batch system.
 
-Inside the directory you should see an executable labeled `cs.status.*`.  Running that command after the submitted job has finished will display the test results. **Everything should be labeled `PASS`.  Any other label indicates that a test may have failed, and should be investigated.** Expected failures can be found in the `$CAM-SIMA/test/existing-test-failures.txt` file.
+Inside the directory you should see an executable labeled `cs.status.*`.  Running that command after the submitted job has finished will display the test results. **Everything should be labeled `PASS` or `EXPECTED FAILURE`.  Any other label indicates that a test may have failed or behaved in an unexpected way, and should be investigated.**  Regression tests that are expected to fail are listed in `$CAM-SIMA/cime_config/testdefs/expected_failures.xml`.  
 
 #### Inspecting test output
 If you have an unexpected FAIL or PEND or DIFF, you will want to investigate further. Start by navigating into the test directory, for example:
