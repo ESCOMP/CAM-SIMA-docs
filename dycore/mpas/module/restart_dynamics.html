@@ -104,7 +104,7 @@
 
             <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
               <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
-                 title=" 0.4% of total for modules and submodules.">19 statements</a>
+                 title=" 0.6% of total for modules and submodules.">29 statements</a>
             </li>
 
             <li class="list-inline-item" id="source-file">
@@ -156,6 +156,7 @@
       <div id="subs-0" class="collapse">
         <div class="list-group list-group-flush">
             <a class="list-group-item" href="../module/restart_dynamics.html#proc-init_restart_dynamics">init_restart_dynamics</a>
+            <a class="list-group-item" href="../module/restart_dynamics.html#proc-read_restart_dynamics">read_restart_dynamics</a>
             <a class="list-group-item" href="../module/restart_dynamics.html#proc-write_restart_dynamics">write_restart_dynamics</a>
         </div>
       </div>
@@ -224,7 +225,78 @@
         </tr>
         <tr>
             <td>
-              <span class="anchor" id="variable-dyn_out~7"></span>
+              <span class="anchor" id="variable-dyn_out"></span>
+              type(<a href='../type/dyn_export_t.html'>dyn_export_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>dyn_out</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-read_restart_dynamics"></span> <h3>public  subroutine <a href='../proc/read_restart_dynamics.html'>read_restart_dynamics</a>(file, dyn_in, dyn_out)  
+</h3></div>
+    <div class="card-body">
+          
+  
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+      </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-file~4"></span>
+              type(file_desc_t),
+            </td>
+<td></td>
+              <td></td>            <td>
+              target
+            </td>
+            <td>::</td>
+            <td><strong>file</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-dyn_in"></span>
+              type(<a href='../type/dyn_import_t.html'>dyn_import_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>dyn_in</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-dyn_out~3"></span>
               type(<a href='../type/dyn_export_t.html'>dyn_export_t</a>),
             </td>
 <td>intent(in)</td>
@@ -280,7 +352,7 @@
         </tr>
         <tr>
             <td>
-              <span class="anchor" id="variable-dyn_out~8"></span>
+              <span class="anchor" id="variable-dyn_out~2"></span>
               type(<a href='../type/dyn_export_t.html'>dyn_export_t</a>),
             </td>
 <td>intent(in)</td>

@@ -259,18 +259,18 @@ constituent index. In case of errors, zero is produced.</p>
 <polygon fill="none" stroke="black" points="1656.39,-91.4 1299.12,-91.4 1299.12,-67.13 1656.39,-67.13 1656.39,-91.4"/>
 <text xml:space="preserve" text-anchor="middle" x="1477.75" y="-75.66" font-family="Helvetica,sans-Serif" font-size="10.50">mpas_dynamical_core_type%dyn_mpas_map_mpas_scalar_index</text>
 </g>
-<!-- none~init_shared_variables -->
+<!-- none~init_shared_variables~2 -->
 <g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node2" class="node">
-<title>none~init_shared_variables</title>
-<g id="a_proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node2"><a xlink:href="../proc/dynamics_to_physics_coupling.html#proc-init_shared_variables" xlink:title="init_shared_variables">
+<title>none~init_shared_variables~2</title>
+<g id="a_proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node2"><a xlink:href="../proc/dynamics_to_physics_coupling.html#proc-init_shared_variables~2" xlink:title="init_shared_variables">
 <polygon fill="#d9534f" stroke="#d9534f" points="1230.12,-30.4 1106.85,-30.4 1106.85,-6.13 1230.12,-6.13 1230.12,-30.4"/>
 <text xml:space="preserve" text-anchor="middle" x="1168.48" y="-14.66" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">init_shared_variables</text>
 </a>
 </g>
 </g>
-<!-- none~init_shared_variables&#45;&gt;proc~dyn_mpas_map_mpas_scalar_index -->
+<!-- none~init_shared_variables~2&#45;&gt;proc~dyn_mpas_map_mpas_scalar_index -->
 <g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge1" class="edge">
-<title>none~init_shared_variables&#45;&gt;proc~dyn_mpas_map_mpas_scalar_index</title>
+<title>none~init_shared_variables~2&#45;&gt;proc~dyn_mpas_map_mpas_scalar_index</title>
 <path fill="none" stroke="#000000" d="M1230.56,-30.39C1279.8,-40.16 1349.27,-53.95 1401.86,-64.39"/>
 <polygon fill="#000000" stroke="#000000" points="1401.18,-67.83 1411.67,-66.34 1402.54,-60.96 1401.18,-67.83"/>
 </g>
@@ -349,9 +349,9 @@ constituent index. In case of errors, zero is produced.</p>
 </a>
 </g>
 </g>
-<!-- proc~dynamics_to_physics_coupling&#45;&gt;none~init_shared_variables -->
+<!-- proc~dynamics_to_physics_coupling&#45;&gt;none~init_shared_variables~2 -->
 <g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge4" class="edge">
-<title>proc~dynamics_to_physics_coupling&#45;&gt;none~init_shared_variables</title>
+<title>proc~dynamics_to_physics_coupling&#45;&gt;none~init_shared_variables~2</title>
 <path fill="none" stroke="#000000" d="M515.35,-16.63C534.68,-13.2 556.18,-9.96 576.06,-8.26 762.59,7.71 983.37,-4.14 1095.03,-12.28"/>
 <polygon fill="#000000" stroke="#000000" points="1094.73,-15.77 1104.96,-13.02 1095.25,-8.79 1094.73,-15.77"/>
 </g>
@@ -371,7 +371,7 @@ constituent index. In case of errors, zero is produced.</p>
 </g>
 </g>
 <!-- proc~dynamics_to_physics_coupling&#45;&gt;none~set_physics_state_external -->
-<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge14" class="edge">
+<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge15" class="edge">
 <title>proc~dynamics_to_physics_coupling&#45;&gt;none~set_physics_state_external</title>
 <path fill="none" stroke="#000000" d="M540.5,-29.26C551.95,-29.26 563.68,-29.26 575.13,-29.26"/>
 <polygon fill="#000000" stroke="#000000" points="574.95,-32.76 584.95,-29.26 574.95,-25.76 574.95,-32.76"/>
@@ -437,37 +437,52 @@ constituent index. In case of errors, zero is produced.</p>
 </g>
 </g>
 <!-- interface~physics_to_dynamics_coupling&#45;&gt;proc~physics_to_dynamics_coupling -->
-<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge15" class="edge">
+<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge16" class="edge">
 <title>interface~physics_to_dynamics_coupling&#45;&gt;proc~physics_to_dynamics_coupling</title>
 <path fill="none" stroke="#000000" stroke-dasharray="5,2" d="M540.5,-109.26C548.45,-109.26 556.54,-109.26 564.58,-109.26"/>
 <polygon fill="#000000" stroke="#000000" points="564.37,-112.76 574.37,-109.26 564.37,-105.76 564.37,-112.76"/>
 </g>
-<!-- proc~stepon_timestep_init -->
+<!-- proc~read_restart_dynamics -->
 <g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node13" class="node">
+<title>proc~read_restart_dynamics</title>
+<g id="a_proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node13"><a xlink:href="../proc/read_restart_dynamics.html" xlink:title="read_restart_dynamics">
+<polygon fill="#d9534f" stroke="#d9534f" points="309.54,-163.4 178.02,-163.4 178.02,-139.13 309.54,-139.13 309.54,-163.4"/>
+<text xml:space="preserve" text-anchor="middle" x="243.78" y="-147.66" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">read_restart_dynamics</text>
+</a>
+</g>
+</g>
+<!-- proc~read_restart_dynamics&#45;&gt;interface~dyn_init -->
+<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge13" class="edge">
+<title>proc~read_restart_dynamics&#45;&gt;interface~dyn_init</title>
+<path fill="none" stroke="#000000" d="M309.87,-151.26C344.35,-151.26 385.47,-151.26 414.64,-151.26"/>
+<polygon fill="#000000" stroke="#000000" points="414.46,-154.76 424.46,-151.26 414.46,-147.76 414.46,-154.76"/>
+</g>
+<!-- proc~stepon_timestep_init -->
+<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node14" class="node">
 <title>proc~stepon_timestep_init</title>
-<g id="a_proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node13"><a xlink:href="../proc/stepon_timestep_init.html" xlink:title="stepon_timestep_init">
+<g id="a_proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node14"><a xlink:href="../proc/stepon_timestep_init.html" xlink:title="stepon_timestep_init">
 <polygon fill="#d9534f" stroke="#d9534f" points="121.02,-41.4 0,-41.4 0,-17.13 121.02,-17.13 121.02,-41.4"/>
 <text xml:space="preserve" text-anchor="middle" x="60.51" y="-25.66" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">stepon_timestep_init</text>
 </a>
 </g>
 </g>
 <!-- proc~stepon_timestep_init&#45;&gt;interface~dynamics_to_physics_coupling -->
-<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge13" class="edge">
+<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge14" class="edge">
 <title>proc~stepon_timestep_init&#45;&gt;interface~dynamics_to_physics_coupling</title>
 <path fill="none" stroke="#000000" d="M121.37,-29.26C129.08,-29.26 137.12,-29.26 145.25,-29.26"/>
 <polygon fill="#000000" stroke="#000000" points="145.24,-32.76 155.24,-29.26 145.24,-25.76 145.24,-32.76"/>
 </g>
 <!-- proc~stepon_run2 -->
-<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node14" class="node">
+<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node15" class="node">
 <title>proc~stepon_run2</title>
-<g id="a_proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node14"><a xlink:href="../proc/stepon_run2.html" xlink:title="stepon_run2">
+<g id="a_proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_node15"><a xlink:href="../proc/stepon_run2.html" xlink:title="stepon_run2">
 <polygon fill="#d9534f" stroke="#d9534f" points="282.54,-121.4 205.02,-121.4 205.02,-97.13 282.54,-97.13 282.54,-121.4"/>
 <text xml:space="preserve" text-anchor="middle" x="243.78" y="-105.66" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">stepon_run2</text>
 </a>
 </g>
 </g>
 <!-- proc~stepon_run2&#45;&gt;interface~physics_to_dynamics_coupling -->
-<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge16" class="edge">
+<g id="proc~~dyn_mpas_map_mpas_scalar_index~~CalledByGraph_edge17" class="edge">
 <title>proc~stepon_run2&#45;&gt;interface~physics_to_dynamics_coupling</title>
 <path fill="none" stroke="#000000" d="M282.84,-109.26C303.23,-109.26 329.36,-109.26 354.97,-109.26"/>
 <polygon fill="#000000" stroke="#000000" points="354.77,-112.76 364.77,-109.26 354.77,-105.76 354.77,-112.76"/>
